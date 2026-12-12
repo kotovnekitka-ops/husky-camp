@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="description" content="CrossFit Husky Camp — выездные кэмпы с тренировками и отдыхом на природе. Программа, размещение и анонсы выездов команды Husky.">
+    <meta name="theme-color" content="#082e4e">
+    <meta property="og:title" content="CrossFit Husky Camp">
+    <meta property="og:description" content="Кроссфит, лес и команда. Тренировки и отдых на выездных кэмпах Husky.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+    <title>CrossFit Husky Camp</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+  </head>
+  <body class="camp-site">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <!-- Боковое меню; на телефоне превращается в верхнюю шапку -->
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="CrossFit Husky Camp, в начало">
+        <img src="./assets/images/logo-husky.png" alt="Husky CrossFit">
+        <span>CAMP</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Открыть меню">Меню</button>
+      <nav class="nav" id="site-navigation" aria-label="Разделы сайта">
+        <a href="#about">О кэмпе</a>
+        <a href="#program">Программа</a>
+        <a href="#price">Стоимость</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="side-bottom">
+        <p>Тренировки.<br>Природа.<br>Свои люди.</p>
+        <button class="btn" type="button" data-book>Забронировать</button>
+      </div>
+    </aside>
+    <main id="main">
+      <!-- Первый экран -->
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="kicker">CrossFit Husky Camp</p>
+          <h1>Кэмп.<br>Лес.<br>Команда.</h1>
+          <p class="lead">Тренировки с тренерами, отдых на природе и общение вне зала.</p>
+          <div class="hero-actions">
+            <button class="btn" type="button" data-book>Забронировать</button>
+            <a class="btn outline" href="#program">Программа кэмпа</a>
+          </div>
+          <p class="meta">
+            <span data-camp-dates>Даты следующего выезда уточняются</span>
+            <br>
+            <span data-camp-location>Место проведения уточняется</span>
+          </p>
+        </div>
+        <div
+          class="camp-gallery"
+          id="camp-gallery"
+          data-folder="./assets/images/camp/"
+          data-photos="photo_2026-12-11_19-52-21.jpg, photo_2026-12-11_20-05-37.jpg, photo_2026-12-11_20-05-40.jpg, photo_2026-12-11_20-05-41.jpg, photo_2026-12-11_20-05-54.jpg, photo_2026-12-11_20-06-35.jpg, photo_2026-12-11_20-06-37.jpg"
+        >
+          <img id="camp-photo" src="" alt="Фотография с кэмпа">
+          <button type="button" class="camp-arrow camp-prev" aria-label="Предыдущее фото">‹</button>
+          <button type="button" class="camp-arrow camp-next" aria-label="Следующее фото">›</button>
+        </div>
+      </section>
+      <div class="summary-line">
+        <div>
+          <strong>С 2017 года</strong>
+          <span>организуем выездные кэмпы</span>
+        </div>
+        <div>
+          <strong>Тренировки и отдых</strong>
+          <span>один день отдыха в середине</span>
+        </div>
+        <div>
+          <strong>CrossFit Husky</strong>
+          <span>вместе за пределами зала</span>
+        </div>
+      </div>
+      <!-- Описание кэмпа и включённые услуги -->
+      <section class="section" id="about">
+        <div class="wrap">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">О кэмпе</p>
+              <h2>Выезд, в котором<br>есть место всему</h2>
+            </div>
+            <p class="body-lg">Утром — зарядка, днём — работа над техникой, вечером — время вместе. Команда Husky организует кэмпы с 2017 года, объединяя тренировки и отдых на природе.</p>
+          </div>
+          <h3>Что входит в программу выезда</h3>
+          <ul class="included">
+            <li>Тренировки</li>
+            <li>Проживание</li>
+            <li>Питание</li>
+            <li>Проезд</li>
+            <li>Активности вне зала</li>
+            <li>Памятные подарки</li>
+            <li>Профессиональные фото</li>
+            <li>День отдыха</li>
+          </ul>
+          <p class="schedule-note">Условия и состав включённых услуг следующего выезда уточняются.</p>
+        </div>
+      </section>
+      <!-- Программа: часы и подписи меняются в js/config.js -->
+      <section class="section" id="program">
+        <div class="wrap">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">Программа</p>
+              <h2>День в кэмпе</h2>
+            </div>
+            <p class="body-lg">Кроссфит, тяжёлая атлетика, гимнастика и утренние зарядки. Один день в середине выезда посвящён отдыху.</p>
+          </div>
+          <div class="types">
+            <span>Кроссфит</span>
+            <span>Тяжёлая атлетика</span>
+            <span>Гимнастика</span>
+            <span>Утренняя зарядка</span>
+          </div>
+          <div class="program-box">
+            <div class="day-tabs" role="tablist" aria-label="Вид дня">
+              <button role="tab" id="day-training" aria-selected="true" aria-controls="schedule-panel" data-day="training">Тренировочный день</button>
+              <button role="tab" id="day-rest" aria-selected="false" aria-controls="schedule-panel" tabindex="-1" data-day="rest">День отдыха</button>
+            </div>
+            <div id="schedule-panel" role="tabpanel" aria-labelledby="day-training">
+              <ol class="schedule">
+                <li>
+                  <time>07:30</time>
+                  <div>
+                    <strong>Утренняя зарядка</strong>
+                    <p>Начинаем день с движения.</p>
+                  </div>
+                </li>
+                <li>
+                  <time>09:30</time>
+                  <div>
+                    <strong>Кроссфит и техника</strong>
+                    <p>Тренировочный блок с тренерами.</p>
+                  </div>
+                </li>
+                <li>
+                  <time>13:00</time>
+                  <div>
+                    <strong>Обед и свободное время</strong>
+                    <p>Время восстановиться и отдохнуть.</p>
+                  </div>
+                </li>
+                <li>
+                  <time>17:00</time>
+                  <div>
+                    <strong>Атлетика или гимнастика</strong>
+                    <p>Работа над движениями по программе дня.</p>
+                  </div>
+                </li>
+                <li>
+                  <time>20:00</time>
+                  <div>
+                    <strong>Вечер вместе</strong>
+                    <p>Общение и внетренировочные активности.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+            <p class="schedule-note">Пример распорядка. Время и порядок занятий будут уточнены.</p>
+          </div>
+        </div>
+      </section>
+      <!-- Размещение и стоимость -->
+      <section class="section" id="price">
+        <div class="wrap">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">Стоимость</p>
+              <h2>Как разместиться</h2>
+            </div>
+            <p class="body-lg">Два варианта проживания. Бронирование по предоплате; возможна оплата частями. Стоимость и условия следующего выезда уточняются.</p>
+          </div>
+          <div class="room-tabs" role="tablist" aria-label="Размещение">
+            <button role="tab" id="room-double" aria-selected="true" aria-controls="room-panel" data-room="double">Вдвоём в номере</button>
+            <button role="tab" id="room-triple" aria-selected="false" aria-controls="room-panel" tabindex="-1" data-room="triple">Втроём в номере</button>
+          </div>
+          <div class="room-panel" id="room-panel" role="tabpanel" aria-labelledby="room-double">
+            <div>
+              <h3 id="room-title">Двухместное размещение</h3>
+              <div class="price" data-camp-price>Стоимость уточняется</div>
+              <p>За одного участника за весь выезд.</p>
+            </div>
+            <div class="room-action">
+              <button class="btn" type="button" data-book>Выбрать размещение</button>
+            </div>
+          </div>
+          <div class="payment">
+            <p>
+              <strong>Бронь по предоплате</strong>
+              <br>Размер и срок внесения сообщит организатор.</p>
+            <p>
+              <strong>Оплата частями</strong>
+              <br>График платежей и условия уточняются.</p>
+          </div>
+        </div>
+      </section>
+      <!-- Информация о тренерах -->
+      <section class="section" id="coaches">
+        <div class="wrap">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">Тренеры</p>
+              <h2>Работа над техникой<br>с командой Husky</h2>
+            </div>
+            <p class="body-lg">В программе — тренировки под руководством тренеров. Состав команды конкретного выезда будет опубликован вместе с подробной программой.</p>
+          </div>
+          <div class="coaches-body">
+            <p class="body-lg">Кроссфит, тяжёлая атлетика и гимнастика — разные направления внутри одного выезда.</p>
+            <ul class="coach-list">
+              <li>Техника движений</li>
+              <li>Тренировочные блоки</li>
+              <li>Утренняя зарядка</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <!-- Ссылки на фотоальбомы -->
+      <section class="section" id="gallery">
+        <div class="wrap">
+          <div class="gallery">
+            <div>
+              <p class="eyebrow">Прошлые выезды</p>
+              <h2>Как это было</h2>
+              <p>Тренировки, природа и участники кэмпов Husky — в фотоальбомах клуба.</p>
+            </div>
+            <div class="album-links">
+              <a href="https://vk.ru/album-122286448_311715081" target="_blank" rel="noopener noreferrer">Алтай 2026</a>
+              <a href="https://vk.ru/album-122286448_308254790" target="_blank" rel="noopener noreferrer">Алтай 2025</a>
+              <a href="https://vk.ru/album-122286448_303415254" target="_blank" rel="noopener noreferrer">Шерегеш 2024</a>
+              <a href="https://vk.ru/album-122286448_296101463" target="_blank" rel="noopener noreferrer">Шерегеш 2023</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Вопросы и ответы: стандартные HTML details -->
+      <section class="section" id="faq">
+        <div class="wrap">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">Ответы на вопросы</p>
+              <h2>Перед поездкой</h2>
+            </div>
+            <p class="body-lg">Здесь собраны основные вопросы о формате выезда. Детали следующего кэмпа появятся после объявления программы.</p>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Будет ли день без тренировок?</summary>
+              <p>Да, в середине кэмпа предусмотрен один день отдыха. Подробности будут в программе выезда.</p>
+            </details>
+            <details>
+              <summary>Какая подготовка нужна?</summary>
+              <p>Требования к опыту и формат нагрузки уточняются у организаторов для конкретного выезда.</p>
+            </details>
+            <details>
+              <summary>Как забронировать место?</summary>
+              <p>Бронирование будет проходить через анкету организатора. Ссылка появится после объявления выезда.</p>
+            </details>
+            <details>
+              <summary>Что взять с собой?</summary>
+              <p>Список вещей будет опубликован вместе с подробной программой и условиями проживания.</p>
+            </details>
+            <details>
+              <summary>Можно ли оплатить частями?</summary>
+              <p>Такая возможность предусмотрена в запросе организаторов. Точный график и условия будут объявлены отдельно.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <!-- Контакты и нижняя кнопка бронирования -->
+      <section class="section contact" id="contacts">
+        <div class="wrap">
+          <div>
+            <p class="eyebrow" style="color:#a8d8b9">CrossFit Husky Camp</p>
+            <h2>До встречи<br>на выезде</h2>
+            <p>Следите за новостями клуба и анонсом следующего кэмпа.</p>
+            <p>
+              <a href="https://t.me/cfhusky" target="_blank" rel="noopener noreferrer">Канал CrossFit Husky</a>
+            </p>
+            <p class="muted">Контакт организатора выезда будет добавлен после согласования.</p>
+          </div>
+          <button class="btn" type="button" data-book>Забронировать</button>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <p>CrossFit Husky Camp</p>
+        <p>ИП Чехов Игорь Валерьевич, директор CrossFit Husky</p>
+      </div>
+    </footer>
+    <div class="floating-book" hidden>
+      <button class="btn" type="button" data-book>Забронировать</button>
+    </div>
+    <!-- Окно бронирования; логика находится в js/booking.js -->
+    <dialog id="booking" aria-labelledby="booking-title">
+      <button class="close" type="button" data-close aria-label="Закрыть">×</button>
+      <h2 id="booking-title">Бронирование кэмпа</h2>
+      <p>
+        <strong id="booking-room"></strong>
+      </p>
+      <p>
+        <span id="booking-message">Запись на следующий выезд ещё не открыта. Следите за анонсом в канале клуба.</span>
+      </p>
+      <p class="muted" id="booking-status">Открытие записи на следующий кэмп будет объявлено в канале клуба.</p>
+      <a class="btn booking-destination" id="booking-destination" href="https://t.me/cfhusky" target="_blank" rel="noopener noreferrer">Следить за анонсом</a>
+    </dialog>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
+
